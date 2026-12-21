@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Free, open-source everyday marketing utilities from Pictik Digital Marketing.">
+<title>Pictik Marketing Tools</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/styles.css">
+<script src="assets/tools.js" defer></script>
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="layout">
+<aside class="sidebar">
+  <a class="brand" href="#seo"><span class="brand-mark">P<span>.</span></span><span><strong>PICTIK</strong><small>MARKETING TOOLS</small></span></a>
+  <div class="sidebar-label">WORKSPACE</div>
+  <nav aria-label="Marketing tools">
+    <a href="#seo" class="nav-link" data-tool="seo"><span class="nav-icon">⌕</span>SEO Meta Tags</a>
+    <a href="#utm" class="nav-link" data-tool="utm"><span class="nav-icon">↗</span>UTM Builder</a>
+    <a href="#hashtag" class="nav-link" data-tool="hashtag"><span class="nav-icon">#</span>Hashtag Generator</a>
+    <a href="#roi" class="nav-link" data-tool="roi"><span class="nav-icon">%</span>ROI Calculator</a>
+  </nav>
+  <div class="sidebar-bottom"><span class="privacy-mark">✓</span><div><strong>Privacy first</strong><small>Your inputs stay in your browser.</small></div></div>
+  <a class="source-link" href="https://github.com/pictikstudio-oss/pictik-marketing-tools" target="_blank" rel="noopener noreferrer">View source on GitHub ↗</a>
+</aside>
+<main id="main" class="main">
+  <header class="topbar"><span>Digital marketing / Toolkit</span><span class="version">Open source · MIT</span></header>
+  <div class="content">
+    <div class="intro"><p class="eyebrow">PICTIK DIGITAL MARKETING</p><h1>Your everyday marketing toolkit.</h1><p>Build better campaigns with four free, practical tools. No sign-up required.</p></div>
+    <div class="tool-grid" aria-label="Choose a tool">
+      <a class="tool-card" data-tool="seo" href="#seo"><span class="tile-icon">⌕</span><strong>SEO Meta Tags</strong><small>Improve your search snippets</small></a>
+      <a class="tool-card" data-tool="utm" href="#utm"><span class="tile-icon">↗</span><strong>UTM Builder</strong><small>Track campaign traffic</small></a>
+      <a class="tool-card" data-tool="hashtag" href="#hashtag"><span class="tile-icon">#</span><strong>Hashtag Generator</strong><small>Generate relevant tag ideas</small></a>
+      <a class="tool-card" data-tool="roi" href="#roi"><span class="tile-icon">%</span><strong>ROI Calculator</strong><small>Measure campaign returns</small></a>
+    </div>
+    <section id="workspace" class="workspace" aria-labelledby="tool-title">
+      <div class="workspace-heading"><div><h2 id="tool-title"></h2><p id="tool-description"></p></div><button id="reset" class="button secondary" type="button">Reset</button></div>
+      <div class="panels">
+        <form id="tool-form" novalidate class="panel"><div id="fields"></div><p id="error" class="error" role="alert" hidden></p><button id="generate" class="button primary" type="submit">Generate</button></form>
+        <section class="panel result" aria-labelledby="result-title">
+          <div class="result-header"><h3 id="result-title">Your result</h3><button id="copy" class="button secondary compact" type="button" disabled>Copy result</button></div>
+          <div id="output" aria-live="polite" class="output"></div>
+          <div id="notice" class="notice"></div>
+        </section>
+      </div>
+    </section>
+    <footer><span>Built by Pictik Digital Marketing</span><span>Free to use, modify and share under the MIT License.</span></footer>
+  </div>
+</main>
+</div>
+<div id="toast" class="toast" role="status" hidden></div>
+<noscript><p class="noscript">Please enable JavaScript to use the marketing tools.</p></noscript>
+</body>
+</html>
